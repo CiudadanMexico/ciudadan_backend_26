@@ -99,7 +99,6 @@ coverage
 # Strapi
 ############################
 
-.env
 license.txt
 exports
 .strapi
@@ -111,17 +110,14 @@ build
 .tmp
 
 *.db
-.env.*
 *.sqlite
 *.db
 .tmp
-.env
 node_modules
 build
 
 *.sqlite
 *.db
-.env
-.env.*
 node_modules
 .tmp
+config.bat
